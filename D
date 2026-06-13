@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>3DS Modding Service</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .header {
+            text-align: center;
+        }
+
+        .card {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 10px;
+        }
+
+        .price {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>3DS Modding Service</h1>
+    <p>Fast • Affordable • Beginner Friendly</p>
+</div>
+
+<div class="card">
+    <h2>What's Included?</h2>
+    <ul>
+        <li>Homebrew Installation</li>
+        <li>Custom Firmware Setup</li>
+        <li>Basic Apps Installed</li>
+        <li>System Check</li>
+    </ul>
+</div>
+
+<div class="card">
+    <h2>Pricing</h2>
+    <p class="price">$10 Per 3DS</p>
+</div>
+
+<div class="card">
+    <h2>Requirements</h2>
+    <ul>
+        <li>Working 3DS/2DS</li>
+        <li>SD Card</li>
+        <li>Backup important data first</li>
+    </ul>
+</div>
+
+<div class="card">
+    <h2>Contact</h2>
+    <p>Discord: YOURNAMEHERE</p>
+    <p>Instagram: YOURNAMEHERE</p>
+</div>
+
+</body>
+</html>
